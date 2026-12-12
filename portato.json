@@ -1,19 +1,19 @@
 {
-    "version": "1.14.0",
+    "version": "1.15.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/portuber/portato/releases/download/v1.14.0/portato_1.14.0_Windows_x86_64.zip",
+            "url": "https://github.com/portuber/portato/releases/download/v1.15.0/portato_1.15.0_Windows_x86_64.zip",
             "bin": [
                 "portato.exe"
             ],
-            "hash": "19cad4c931a00b4979983fe06b40e14a79d1f7762b146c214d3f8ff4719215e6"
+            "hash": "4669a755c35ba182b63d0dc452e8ecd9bd1f987ae8caf2bbdb12f55e8372bcd7"
         },
         "arm64": {
-            "url": "https://github.com/portuber/portato/releases/download/v1.14.0/portato_1.14.0_Windows_arm64.zip",
+            "url": "https://github.com/portuber/portato/releases/download/v1.15.0/portato_1.15.0_Windows_arm64.zip",
             "bin": [
                 "portato.exe"
             ],
-            "hash": "e87de92c48e6cd0037038a1758e25137db4962d56310ef85058a6c16f490c0bf"
+            "hash": "327cbc15ce962deec69135c21db439e13f47bbc743bb11247661847c33115fee"
         }
     },
     "homepage": "https://github.com/portuber/portato",
